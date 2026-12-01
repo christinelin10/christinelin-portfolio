@@ -40,7 +40,7 @@ Design Strategy Project to connect community members to existing community garde
 ## Assignment 3&4: [Critique by Design](critique-by-design)
 For this assignment, make sure you set up and link to a new page.  This page is linking to a new Markdown document called `critique-by-design.md`.  
 
-## Final project
+## Final Project
 Since 2013, the strongest students in reading and math have held steady while the weakest have fallen further and further behind, and the gap between them has grown in every grade from fourth grade through senior year. 
 - [Part I](final-project-part-one)
 - [Part II](final-project-part-two)
