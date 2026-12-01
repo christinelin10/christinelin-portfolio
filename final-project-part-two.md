@@ -84,15 +84,12 @@ Visualization: Percentage of 16- to 24-year-olds in school or graduated, 1970–
 > I interviewed three CMU graduate students. My notes combine their answers rather than separating them by person, so the table below lists the responses I recorded for each question across all three interviews.
 
 | Questions | Responses |
-|------------|-------------------------------|
+|-----------|-----------|
 | 1. What was the most interesting part? | The story itself: the narrative of how the gap develops through school. |
-| 2. What was the most confusing part? What made it hard to follow?	| The math vs. reading graphs: having both subjects in the same charts made them hard to read. |
-| 3. What was the most surprising thing you learned? |	The difference between high performers and low performers. |
+| 2. What was the most confusing part? What made it hard to follow? | The math vs. reading graphs: having both subjects in the same charts made them hard to read. |
+| 3. What was the most surprising thing you learned? | The difference between high performers and low performers. |
 | 4. Which chart or moment had the most impact on you? | The dropout rate. |
-| 5. What is the one thing you would change to make the story clearer? | Show a metric for the average difference (gap) that includes the 10th percentile.
-Include the full overall average.
-Mark specific dips in the year-by-year data.
-Label the y-axis to say what the scores are. |
+| 5. What is the one thing you would change to make the story clearer? | Show a metric for the average difference (gap) that includes the 10th percentile. Include the full overall average. Mark specific dips in the year-by-year data. Label the y-axis to say what the scores are. |
 
 > Summary: The narrative and the contrast between high and low performers worked; the gap between top and bottom students was the most surprising finding, and the dropout section had the most impact. The biggest problem was readability: combining math and reading in the same charts was confusing, and the score axes did not explain what the numbers mean. Interviewees also wanted the gap expressed as a single number and wanted the overall average shown for context.
 
