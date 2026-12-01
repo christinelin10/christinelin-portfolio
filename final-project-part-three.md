@@ -16,14 +16,14 @@ My story follows the gap between America's strongest and weakest performing stud
 
 
 ### The audience
-My story is primarily for policy makers and parents. I believe that many of the teachers are already aware of this trend, but people who do not interact with a massive amount of students every day into every year may not be aware of these issues. Additionally, many of the people who are able to enact change or who care deeply about this issue likely exist in the upper portion of former students, so they may be even more blind to this issue because of their own experiences. This is one of the main reasons why I searched for dropout rates because I did not want the 12th grade metrics / performance gap to be skewed. 
+My story is primarily for policy makers and parents. I believe that many of the teachers are already aware of this trend because they interact with a variety of students every day and every year. Prior to teaching, I was not aware of this phenomena, but this is because non educators do not interact with a massive amount of students every day into every year. Additionally, many of the people who are able to enact change or who care deeply about this issue likely exist in the upper portion of former students, so they may be even more blind to this issue because of their own experiences. This is one of the main reasons why I searched for dropout rates because I did not want the 12th grade metrics / performance gap to be skewed. 
 
 As mentioned in my Shorthand, I have a deep personal connection to this story. As a former educator at a highly diverse school, I experienced many students that were entering my math class without the necessary or basic computational skills required of a high schooler. It was evident that a large portion of our student body were operating below proficiency, and this was incredibly jarring to me -- as I was a student in the upper performance brackets. 
 
 This trend seems obvious, but I do not think people truly understand to what degree this is happening. 
 
 ### Final design decisions
-I wanted to showcase the degree to which the bottom 10% is truly suffering and to the degree that it is continually being exacerbated. With the national average vs a snapshot, the range plots, and the striking statistic of dropout rate, I believe I have done that. 
+I wanted to showcase the degree to which the bottom 10% is truly suffering and to the degree that it is continually being exacerbated. With the national average vs a snapshot, the range plots, and the striking statistic of dropout rate, I believe I have done that. Aside from this, a comprehensive final design decision list exists in my changes and audience portion. 
 
 ### References
 #### Data
